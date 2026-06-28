@@ -1,0 +1,7 @@
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/sells\",\"status\":\"200\",\"responseTime\":\"5.080\"}","timestamp":"2026-06-28T08:41:15.000Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/sells\",\"status\":\"200\",\"responseTime\":\"0.255\"}","timestamp":"2026-06-28T08:42:43.599Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/sells\",\"status\":\"200\",\"responseTime\":\"0.407\"}","timestamp":"2026-06-28T08:42:52.756Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/sells\",\"status\":\"200\",\"responseTime\":\"0.174\"}","timestamp":"2026-06-28T08:43:47.070Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/sells\",\"status\":\"200\",\"responseTime\":\"3.935\"}","timestamp":"2026-06-28T08:48:48.458Z"}
+{"level":"\u001b[31merror\u001b[39m","message":"request to add a person","timestamp":"2026-06-28T08:49:39.462Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/sells\",\"status\":\"200\",\"responseTime\":\"5.451\"}","timestamp":"2026-06-28T08:49:39.467Z"}
